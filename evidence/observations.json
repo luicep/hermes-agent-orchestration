@@ -1,0 +1,84 @@
+{
+  "collection_date": "2026-12-31T03:15:05.103278-05:00",
+  "component_checks_on_FED_PC": [
+    {
+      "check": "local model allowed only on expected loopback",
+      "passed": true
+    },
+    {
+      "check": "parallel independent vs dependent/write classification",
+      "passed": true
+    },
+    {
+      "check": "duplicate assignments rejected",
+      "passed": true
+    },
+    {
+      "check": "duplicate read suppression does not suppress writes",
+      "passed": true
+    },
+    {
+      "check": "read-only local tool selection and no-tools exception",
+      "passed": true
+    },
+    {
+      "check": "scheduler independent workers overlap",
+      "completed_fake_workers": 2,
+      "observed_peak": 2,
+      "passed": true
+    },
+    {
+      "check": "scheduler write-classified workers serialize",
+      "completed_fake_workers": 2,
+      "observed_peak": 1,
+      "passed": true
+    }
+  ],
+  "configuration": {
+    "approval_keys_present": true,
+    "delegation_key_present": true,
+    "mcp_explicitly_disabled": 0,
+    "mcp_server_entries": 2,
+    "qualification": "Settings presence does not prove enforcement; sandboxing not verified."
+  },
+  "historical_qa": {
+    "qualification": "Reported historical QA across the desktop project, not a current full-runtime test; do not sum overlapping reports.",
+    "reported_counts": {
+      "INFO": 26,
+      "LIMIT": 1,
+      "NOT RUN": 8,
+      "PASS": 134,
+      "REVIEW": 8
+    },
+    "source_date": "2026-12-17T19:00:07-05:00",
+    "source_sha256": "3f0874f2c94c00cc6f894e6a7ff9592ae5401f6d67fc0c048f81026c7bc724cf"
+  },
+  "historical_tool_exchange_metadata": {
+    "delegation_calls": 32,
+    "delegation_matched_results": 32,
+    "mcp_calls": 7,
+    "mcp_matched_results": 7,
+    "qualification": "Stored tool calls matched with tool-role responses; not necessarily successful, unique requests or attributable to the custom scheduler.",
+    "rows_sampled": 1790
+  },
+  "input_evidence_sha256": "4ef72c98f24004e1195e85ed8de29f18e1b4b7f99fd2d633debb1c7bd4f07745",
+  "installed_launchers": {
+    "hermes": true,
+    "hermes-desktop-professional": true,
+    "hermes-sable-desktop": true
+  },
+  "limitations": [
+    "No scheduler runtime markers or native dispatch receipts were recovered in the bounded scan.",
+    "No direct integration call site was recovered in either inspected checkout.",
+    "No actual OS sandbox or permission enforcement behavior tested; upstream code and tests are not original work."
+  ],
+  "qualification": "Actual exact-hash custom source, synthetic in-process workers and stubbed native dependencies. No live agents, network, tools or permissions enforced.",
+  "source_snapshot": {
+    "bytes": 11260,
+    "custom_integration_references_found": false,
+    "matches_dec26_original": true,
+    "qualification": "Exact original custom component, not proof of the active backend importing it.",
+    "sha256": "92170da03645539274fdbd9bb7ac055a136c549e56a6e9228b49e86bc34714b3",
+    "tracked_in_checkout": false
+  }
+}

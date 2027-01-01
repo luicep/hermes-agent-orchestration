@@ -1,0 +1,37 @@
+{
+  "environment": "Independent archive verification workspace; synthetic workers; no live LLM, MCP, sandbox, or OS permission enforcement.",
+  "results": [
+    {
+      "check": "local model allowed only on expected loopback",
+      "passed": true
+    },
+    {
+      "check": "parallel independent vs dependent/write classification",
+      "passed": true
+    },
+    {
+      "check": "duplicate assignments rejected",
+      "passed": true
+    },
+    {
+      "check": "duplicate read suppression does not suppress writes",
+      "passed": true
+    },
+    {
+      "check": "read-only local tool selection and no-tools exception",
+      "passed": true
+    },
+    {
+      "check": "scheduler independent workers overlap",
+      "completed_fake_workers": 2,
+      "observed_peak": 2,
+      "passed": true
+    },
+    {
+      "check": "scheduler write-classified workers serialize",
+      "completed_fake_workers": 2,
+      "observed_peak": 1,
+      "passed": true
+    }
+  ]
+}

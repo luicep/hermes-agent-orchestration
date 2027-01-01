@@ -1,0 +1,70 @@
+{
+  "scope": "Native Hermes capabilities from the archived source, not custom inventions or proof each was activated in the workstation runtime.",
+  "archive_sha256": "ca54654f36fabb5ef9c71a739fbfebc12e1f89e5c7f2d25516a8b302ef839f09",
+  "source_records": [
+    {
+      "relative_upstream_path": "agent/context_compressor.py",
+      "sha256": "2ef533f8bd279ebb9267cae5135e33f39b37859922f29879fa58a2ad375ae9e4",
+      "summary": "Native context compression: summarize older turns while preserving head and tail, with tool-output pruning first."
+    },
+    {
+      "relative_upstream_path": "agent/context_compressor_prune.py",
+      "sha256": "d268b9096cfd2152b0517cb9c7c66433f480e88f3e185d8fab0f6236c2577b7f",
+      "summary": "Native deterministic proactive tool-result pruning."
+    },
+    {
+      "relative_upstream_path": "agent/context_compressor_tail.py",
+      "sha256": "4d643e9f81657a922d440e52c283f7213350f054e4412f44b7da9965bb043966",
+      "summary": "Lean tail can demote stale tool outputs to recoverable session-history stubs."
+    },
+    {
+      "relative_upstream_path": "agent/prompt_cache_boundary.py",
+      "sha256": "82dfe2db84454e42583a0fa9b512317db973c9e842380543c6f787add3f0d548",
+      "summary": "Stable prompt-prefix boundaries are declared for supported provider caching."
+    },
+    {
+      "relative_upstream_path": "agent/subagents/prefix_gate.py",
+      "sha256": "2808c457606e62acc7d6c612c7ef3f923b1d46ba31264688eb548eb586f39586",
+      "summary": "Optional sibling cache warm-up gate groups workers that can share a cache entry."
+    },
+    {
+      "relative_upstream_path": "agent/memory_context.py",
+      "sha256": "f33ac4c659f1a7cd08e3ecf159dae222a3c51eba536faee7406eccc13bb1880c",
+      "summary": "Recall fencing for model-visible memory and sanitization of output."
+    },
+    {
+      "relative_upstream_path": "evals/core_tool_deferral/README.md",
+      "sha256": "275d62681c14d00737467fb26e7741c7fd6804181bd14cdca9027b441cba4e7c",
+      "summary": "Native evaluation for deferred tool discovery and usage."
+    },
+    {
+      "relative_upstream_path": "evals/prefix_rediet/README.md",
+      "sha256": "5ea9cb7af41ef3aa61a2e8edba17f06bac132e27c7e1b0347ea7d3ec6151f030",
+      "summary": "Native evaluation for reduced fixed prompt surface."
+    },
+    {
+      "relative_upstream_path": "evals/sibling_prompt_cache/README.md",
+      "sha256": "55c56977d986a675cb67df9013a9076f231b1512925e1e818d6df5b17a6f7d4e",
+      "summary": "Upstream reference trial for sibling prompt-cache reuse; not a locally reproduced measurement."
+    }
+  ],
+  "upstream_reference": {
+    "route": "Nous, gpt-5.6-luna",
+    "worker": "B, different context",
+    "before_prompt_tokens": 7622,
+    "before_cached_tokens": 0,
+    "after_prompt_tokens": 7627,
+    "after_cached_tokens": 7574,
+    "reference_source": "evals/sibling_prompt_cache/README.md",
+    "qualification": "Upstream documented reference only; not measured on Luis Cepeda\u2019s workstation, no direct attribution to the optional gate or to the December 30 engine benchmark."
+  },
+  "owner_integration": {
+    "native_delegation_call_response_pairs": 32,
+    "component_checks_passed": 7,
+    "synthetic_worker_peaks": {
+      "independent": 2,
+      "write_classified": 1
+    },
+    "qualification": "Agent observation/export and isolated archived scheduler tests. Native activity separate from custom scheduler activation; no live custom import or permission enforcement proven."
+  }
+}

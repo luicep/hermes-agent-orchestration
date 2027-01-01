@@ -1,0 +1,37 @@
+{
+  "qualification": "Fresh packaging-time replay with fake workers; no live agent or model executed.",
+  "results": [
+    {
+      "check": "local model allowed only on expected loopback",
+      "passed": true
+    },
+    {
+      "check": "parallel independent vs dependent/write classification",
+      "passed": true
+    },
+    {
+      "check": "duplicate assignments rejected",
+      "passed": true
+    },
+    {
+      "check": "duplicate read suppression does not suppress writes",
+      "passed": true
+    },
+    {
+      "check": "read-only local tool selection and no-tools exception",
+      "passed": true
+    },
+    {
+      "check": "scheduler independent workers overlap",
+      "passed": true,
+      "observed_peak": 2,
+      "completed_fake_workers": 2
+    },
+    {
+      "check": "scheduler write-classified workers serialize",
+      "passed": true,
+      "observed_peak": 1,
+      "completed_fake_workers": 2
+    }
+  ]
+}
